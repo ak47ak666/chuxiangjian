@@ -1,0 +1,134 @@
+.memory-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.memory-header .page-title {
+  margin-bottom: 0;
+  font-size: 20px;
+}
+
+.memory-search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  max-width: 400px;
+}
+
+.memory-tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--border);
+}
+
+.memory-tab {
+  padding: 8px 20px;
+  border: none;
+  background: transparent;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  margin-bottom: -1px;
+  transition: all 0.15s ease;
+}
+
+.memory-tab:hover {
+  color: var(--primary);
+}
+
+.memory-tab.active {
+  color: var(--primary);
+  border-bottom-color: var(--primary);
+}
+
+.memory-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.memory-card {
+  padding: 20px;
+}
+
+.memory-card-date {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 8px;
+}
+
+.memory-card-divider {
+  height: 1px;
+  background: var(--border);
+  margin-bottom: 12px;
+}
+
+.memory-card-summary {
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.memory-card-meta {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.memory-msg-card {
+  padding: 16px 20px;
+}
+
+.memory-msg-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.memory-msg-role {
+  font-size: 12px;
+  font-weight: 600;
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+}
+
+.role-user {
+  background: var(--primary-light);
+  color: var(--primary);
+}
+
+.role-assistant {
+  background: #F3F4F6;
+  color: var(--text-secondary);
+}
+
+.memory-msg-time {
+  font-size: 12px;
+  color: var(--text-muted);
+}
+
+.memory-msg-content {
+  font-size: 14px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 0;
+}
+
+.page-info {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
